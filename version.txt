@@ -1,3 +1,3 @@
-12
-https://raw.githubusercontent.com/ranashahza/honda-dtc-android/main/Honda_Immo_Off_Android_v2.1.apk
-251284d2ff320e9f6e0a9465d07a7f2e
+13
+https://raw.githubusercontent.com/ranashahza/honda-dtc-android/main/Honda_Immo_Off_Android_v2.2.apk
+b482e8f6d4c5187a00a3fbcd5aafb2e7
